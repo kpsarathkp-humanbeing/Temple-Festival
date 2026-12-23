@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#174b3a">
+<title>Thrissur Temple Festival Calendar 2027</title>
+<style>
+:root{--green:#174b3a;--green2:#246b50;--gold:#d49a35;--ink:#202923;--muted:#647168;--paper:#f5f7f3;--line:#dce5dc;--white:#fff;--amber:#fff2d8;--blue:#e8f1fb}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(130deg,#123c30,#246b50);color:white;padding:28px 18px 24px}
+.wrap{max-width:1050px;margin:auto}.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:11px;font-weight:800;color:#d9e9d9}
+h1{font-size:clamp(27px,5vw,42px);line-height:1.1;margin:8px 0}header p{max-width:700px;color:#e3eee6;margin:10px 0 0}
+main{padding:18px;max-width:1050px;margin:auto}.notice{background:#fff8e8;border:1px solid #eed9a8;border-radius:12px;padding:12px 14px;margin:0 0 16px;color:#674c16;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat{background:white;border:1px solid var(--line);border-radius:12px;padding:13px}.stat b{display:block;font-size:23px;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0}
+input,select,button{font:inherit;border-radius:9px;border:1px solid #cbd8cd;padding:11px;background:white;color:var(--ink);min-width:0}
+button{cursor:pointer;background:var(--green);color:white;border-color:var(--green);font-weight:700}button.secondary{background:white;color:var(--green)}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0 10px}.section-head h2{margin:0;font-size:20px}.muted{color:var(--muted);font-size:12px}
+a{color:var(--green)}:root{color-scheme:light;padding-bottom:env(safe-area-inset-bottom,0px);padding-top:env(safe-area-inset-top,0px)}.ph{height:130px;border-radius:9px;background:linear-gradient(135deg,#eaf1eb,#fff2d8);display:flex;align-items:center;justify-content:center;font-size:34px;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover}.why{background:#fff8e8;border-radius:9px;padding:8px;font-size:13px}.dialog img{max-width:100%;border-radius:9px}.controls select,.controls input{width:100%}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.card{background:white;border:1px solid var(--line);border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:7px}
+.card h3{margin:0;font-size:17px}.meta{font-size:13px;color:var(--muted)}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:11px;font-weight:750;padding:4px 8px;border-radius:30px;background:#edf2ed;color:#315440}.confirmed{background:#e4f4e9;color:#176239}.expected{background:#fff0d4;color:#80530a}.pending{background:#e8f1fb;color:#28577f}
+.card p{margin:0;font-size:13px}.card button{align-self:flex-start;margin-top:auto;padding:8px 11px;font-size:12px}
+.empty{background:white;border:1px dashed #b9c9bc;border-radius:12px;padding:25px;text-align:center;color:var(--muted);grid-column:1/-1}
+.month{margin-top:22px}.month h3{color:var(--green);border-bottom:2px solid var(--line);padding-bottom:7px}
+table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eaf1eb;color:#294b38}
+footer{padding:24px 18px;text-align:center;color:var(--muted);font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#10251dcc;z-index:5;padding:18px;align-items:center;justify-content:center}.modal.open{display:flex}.dialog{background:white;border-radius:15px;max-width:540px;width:100%;padding:20px;max-height:85vh;overflow:auto}.dialog h2{margin:0 0 8px}.close{float:right;background:#edf2ed;color:var(--ink);border:0}
+@media(max-width:700px){.controls{grid-template-columns:1fr 1fr}.controls input{grid-column:1/-1}.grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:20px}main{padding:13px}th,td{padding:8px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Local culture • Temple events • 2027</div>
+<h1>Thrissur Temple<br>Festival Calendar</h1>
+<p>Explore Pooyam, Shashti, Deshavilakku, Vela, Pooram, Thalappoli, Uthram Vilakku and Ayyappa festivals around Marathakkara and nearby villages.</p>
+</div></header>
+<main>
+<div class="notice"><b>Important:</b> This is an initial community register, not an official temple calendar. Dates and event details must be confirmed with the temple committee before travel. “Expected” and “Pending” entries are not confirmed dates.</div>
+<div class="stats">
+<div class="stat"><b id="eventCount">0</b><span>Festival entries</span></div>
+<div class="stat"><b id="templeCount">0</b><span>Temple / locations</span></div>
+<div class="stat"><b>1202</b><span>Malayalam year</span></div>
+</div>
+<div class="section-head"><h2>Find a festival</h2><span class="muted" id="resultCount"></span></div>
+<div class="controls">
+<input id="search" placeholder="Search temple, village or festival…" aria-label="Search">
+<select id="when" aria-label="When"><option value="up">Upcoming</option><option value="done">Completed</option><option value="">All dates</option></select>
+<select id="year" aria-label="Malayalam year"><option value="">All Malayalam years</option><option value="1202">1202 (from 17 Aug 2026)</option><option value="1203">1203 (from about 17 Aug 2027)</option></select>
+<select id="month"><option value="">All months</option></select>
+<select id="type"><option value="">All festival types</option></select>
+<select id="status"><option value="">All statuses</option><option>Listed</option><option>Expected</option><option>Pending confirmation</option></select>
+</div>
+<div class="section-head"><h2>Festival listings</h2><button class="secondary" id="export">Export CSV</button></div>
+<div id="cards" class="grid"></div>
+<div class="section-head"><h2>Temple directory</h2><span class="muted">Festival focus and locality</span></div>
+<div id="temples" class="grid"></div>
+<div class="section-head"><h2>How to use this register</h2></div>
+<div class="notice" style="background:white;color:var(--ink);border-color:var(--line)">
+<b>Before visiting:</b> check the temple's official notice or call the committee. Lunar observances such as Pooyam and Shashti recur monthly, but public celebrations vary by temple. This page currently contains a starter dataset and should be updated as new notices are verified.
+</div>
+</main>
+<footer>Thrissur Temple Festival Calendar • Community information project • Verify dates locally before travelling.</footer>
+<div class="modal" id="modal"><div class="dialog"><button class="close" id="close">Close ✕</button><div id="detail"></div></div></div>
+<script>
+const events = [
+{date:"2026-11-21",name:"Guruvayur Ekadasi",temple:"Guruvayur Sree Krishna Temple",village:"Guruvayur, Thrissur",type:"Ekadasi",deity:"Krishna",status:"Listed",highlight:"Major Ekadasi observance.",source:"Kerala Tourism festival calendar",note:"Expect heavy crowds."},
+{date:"2027-01-03",name:"Sankaramkulangara Vela",temple:"Sankaramkulangara Temple",village:"Poonkunnam, Thrissur",type:"Vela",deity:"Bhagavathy",status:"Listed",highlight:"Annual Vela celebration.",source:"Thrissur DTPC festival calendar",note:"Confirm programme and timings with the temple."},
+{date:"2027-01-11",name:"Pooram celebrations",temple:"Sree Cherukurumbakkavu Bhagavathy Temple",village:"Mundur / Shankaramkandam",type:"Pooram",deity:"Bhagavathy",status:"Expected",highlight:"Published programme listing mentions processions, Panchavadyam, Kavadi and Thalappoli.",source:"Festival programme listing cited in initial register",note:"Check the latest temple notice before visiting."},
+{date:"2027-01-12",name:"Thira and Theyyam programme",temple:"Sree Cherukurumbakkavu Bhagavathy Temple",village:"Mundur / Shankaramkandam",type:"Thira / Theyyam",deity:"Bhagavathy",status:"Expected",highlight:"Traditional ritual performances and temple celebrations.",source:"Festival programme listing cited in initial register",note:"Performance timings may change."},
+{date:"2027-01-13",name:"Aarattu and flag-lowering",temple:"Sree Cherukurumbakkavu Bhagavathy Temple",village:"Mundur / Shankaramkandam",type:"Ulsavam",deity:"Bhagavathy",status:"Expected",highlight:"Closing-day temple rituals.",source:"Festival programme listing cited in initial register",note:"Confirm with temple committee."},
+{date:"2027-01-19",name:"Makarachovva Vela",temple:"Njellur Sree Subramanya Swamy Temple",village:"Kallur, Thrissur",type:"Vela",deity:"Subramanya / Murugan",status:"Listed",highlight:"Makarachovva festival and temple celebrations.",source:"Njellur Temple 2027 calendar",note:"Check official temple calendar for timings."},
+{date:"2027-01-22",name:"Thaipooyam",temple:"Koorkenchery Sree Maheswara Temple",village:"Koorkenchery, Thrissur",type:"Pooyam",deity:"Shiva / Subramanya festival tradition",status:"Listed",highlight:"Kavadi and devotional celebrations.",source:"Kerala Tourism / festival calendar listing",note:"Confirm event schedule locally."},
+{date:"2027-02-15",name:"Kuttanellur Pooram period",temple:"Kuttanellur Bhagavathy Temple",village:"Kuttanellur, Thrissur",type:"Pooram",deity:"Bhagavathy",status:"Expected",highlight:"Annual Pooram celebration period reported as 15–22 February.",source:"Specialist festival listing",note:"Exact programme and date require temple confirmation."},
+{date:"2027-02-23",name:"Machattu Mamangam",temple:"Machattu Thiruvanikavu Temple",village:"Wadakkanchery, Thrissur",type:"Mamangam",deity:"Bhagavathy",status:"Listed",highlight:"Traditional temple festival.",source:"Thrissur festival calendar listing",note:"Outside the core local circuit; check travel details."},
+{date:"2027-02-23",name:"Uthralikkavu Pooram",temple:"Sree Ruthira Mahakalikavu Temple",village:"Wadakkanchery, Thrissur",type:"Pooram",deity:"Bhagavathy",status:"Expected",highlight:"Elephant procession and percussion performances.",source:"Thrissur festival calendar listing",note:"Sources differ: 23 February or 2 March 2027. Outside the core 25 km area; verify current programme."},
+{date:"2027-03-20",name:"Arattupuzha Pooram",temple:"Arattupuzha Sree Sastha Temple",village:"Arattupuzha, Thrissur",type:"Pooram",deity:"Sastha",status:"Listed",highlight:"Traditional Deva Mela and participating temple deities.",source:"Festival calendar listing",note:"Confirm final date and procession schedule."},
+{date:"",name:"Peruvanam Pooram",temple:"Peruvanam Mahadeva Temple",village:"Cherpu, Thrissur",type:"Pooram",deity:"Shiva",status:"Pending confirmation",highlight:"Historic Pooram with traditional percussion and processions.",source:"Kerala Tourism seasonal festival listing",note:"March period only; exact date not established in this starter register."},
+{date:"2027-04-17",name:"Thrissur Pooram",temple:"Vadakkumnathan Temple / Thekkinkadu Maidanam",village:"Thrissur",type:"Pooram",deity:"Shiva and participating deities",status:"Listed",highlight:"Kudamattom, Ilanjithara Melam and major processions.",source:"Thrissur festival calendar listing",note:"Check official announcements for timings and access arrangements."},
+{date:"2027-06-12",name:"Prathishta Dinam",temple:"Njellur Sree Subramanya Swamy Temple",village:"Kallur, Thrissur",type:"Prathishta Dinam",deity:"Subramanya",status:"Listed",highlight:"Annual consecration-day observances.",source:"Njellur Temple 2027 calendar",note:"Confirm pooja timings."},
+{date:"2027-09-27",name:"Ayilya Pooja",temple:"Njellur Sree Subramanya Swamy Temple",village:"Kallur, Thrissur",type:"Ayilya Pooja",deity:"Subramanya / serpent deities",status:"Listed",highlight:"Special pooja listed in the temple calendar.",source:"Njellur Temple 2027 calendar",note:"Confirm details with temple."},
+{date:"2027-11-04",name:"Skanda Shashti",temple:"Njellur Sree Subramanya Swamy Temple",village:"Kallur, Thrissur",type:"Shashti",deity:"Subramanya / Murugan",status:"Listed",highlight:"Annual Skanda Shashti observance.",source:"Njellur Temple 2027 calendar",note:"Other temples may observe Shashti on the lunar date; check local calendars."},
+{date:"2027-12-16",name:"Pooyam Mahotsavam",temple:"Njellur Sree Subramanya Swamy Temple",village:"Kallur, Thrissur",type:"Pooyam",deity:"Subramanya",status:"Listed",highlight:"Annual Pooyam Mahotsavam.",source:"Njellur Temple 2027 calendar",note:"Confirm timings and programme."},
+{date:"",name:"Monthly Pooyam observance",temple:"Kerala Pazhani Temple",village:"Puthur, Thrissur",type:"Pooyam",deity:"Subramanya",status:"Pending confirmation",highlight:"Track monthly Pooyam poojas and any annual Kavadi celebration.",source:"Temple-specific notice required",note:"No public festival date has been verified here."},
+{date:"",name:"Monthly Shashti observance",temple:"Thayamkulangara Subrahmanya Temple",village:"Cherpu, Thrissur",type:"Shashti",deity:"Subramanya",status:"Pending confirmation",highlight:"Track monthly Shashti and annual Thaipooyam programmes.",source:"Temple-specific notice required",note:"Monthly observance does not imply a large public festival."},
+{date:"",name:"Deshavilakku / Mandala celebrations",temple:"Sree Dharma Sastha Temple",village:"Marathakkara, Thrissur",type:"Deshavilakku",deity:"Dharma Sastha",status:"Pending confirmation",highlight:"Track local Vilakku, bhajans and Mandala-season programmes.",source:"Temple committee announcement required",note:"Date not published in this starter register."},
+{date:"",name:"Ayyappa Vilakku / Deshavilakku",temple:"Chakkamkulangara Sastha Temple",village:"Thalore, Thrissur",type:"Ayyappa Vilakku",deity:"Dharma Sastha",status:"Pending confirmation",highlight:"Track Mandala and Makaravilakku-season events.",source:"Temple committee announcement required",note:"Date not verified."},
+{date:"",name:"Uthram Vilakku",temple:"Edakkunni Devi Temple",village:"Ollur, Thrissur",type:"Uthram Vilakku",deity:"Bhagavathy",status:"Pending confirmation",highlight:"Annual Bhagavathy temple celebration.",source:"Temple committee announcement required",note:"Exact star/date and programme need confirmation."},
+{date:"",name:"Annual temple festival",temple:"Mathikunnu Bhagavathy Temple",village:"Thrikkur, Thrissur",type:"Ulsavam",deity:"Bhagavathy",status:"Pending confirmation",highlight:"Track local Vela, Thalappoli and annual Ulsavam announcements.",source:"Temple committee announcement required",note:"Do not assume all listed festival types occur every year."},
+{date:"",name:"Sastha celebrations",temple:"Thiruvullakkavu Dharma Sastha Temple",village:"Cherpu, Thrissur",type:"Ayyappa Vilakku",deity:"Dharma Sastha",status:"Pending confirmation",highlight:"Track annual Sastha celebrations and special observances.",source:"Temple committee announcement required",note:"Date and exact programme not verified."}
+];
+const temples = [
+["Sree Dharma Sastha Temple","Marathakkara","Dharma Sastha","Deshavilakku, Mandala Pooja, Makaravilakku"],
+["Edakkunni Devi Temple","Ollur","Bhagavathy","Uthram Vilakku"],
+["Chakkamkulangara Sastha Temple","Thalore","Dharma Sastha","Ayyappa Vilakku, Deshavilakku"],
+["Kerala Pazhani Temple","Puthur","Subramanya","Pooyam, Shashti, Kavadi"],
+["Thayamkulangara Subrahmanya Temple","Cherpu","Subramanya","Thaipooyam, Pooyam, Shashti"],
+["Njellur Sree Subramanya Swamy Temple","Kallur","Subramanya","Makarachovva, Pooyam, Skanda Shashti"],
+["Peruvanam Mahadeva Temple","Cherpu","Shiva","Peruvanam Pooram"],
+["Kuttanellur Bhagavathy Temple","Kuttanellur","Bhagavathy","Kuttanellur Pooram"],
+["Mathikunnu Bhagavathy Temple","Thrikkur","Bhagavathy","Annual Ulsavam; details pending"],
+["Thiruvullakkavu Dharma Sastha Temple","Cherpu","Dharma Sastha","Sastha celebrations"],
+["Koorkenchery Sree Maheswara Temple","Koorkenchery","Shiva","Thaipooyam"],
+["Sree Cherukurumbakkavu Bhagavathy Temple","Mundur / Shankaramkandam","Bhagavathy","Pooram, Thira, Theyyam, Thalappoli"]
+];
+events.sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999"));
+events.forEach(e=>{if(!temples.some(x=>e.temple.startsWith(x[0])))temples.push([e.temple,e.village.split(",")[0],e.deity,e.name])});
+const today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"});
+const kv=d=>d>="2027-08-17"?"1203":"1202";
+const maps=e=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(e);
+const months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const $=id=>document.getElementById(id);
+months.forEach((m,i)=>{let o=document.createElement("option");o.value=String(i+1).padStart(2,"0");o.textContent=m;$("month").append(o)});
+[...new Set(events.map(e=>e.type))].sort().forEach(t=>{let o=document.createElement("option");o.textContent=t;$("type").append(o)});
+function fmt(d){if(!d)return "Date not announced";return new Date(d+"T12:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}
+function statusClass(s){return s==="Listed"?"confirmed":s==="Expected"?"expected":"pending"}
+function render(){
+ let q=$("search").value.toLowerCase(),m=$("month").value,t=$("type").value,s=$("status").value;
+ let rows=events.filter(e=>(!q||[e.name,e.temple,e.village,e.type,e.deity].join(" ").toLowerCase().includes(q))&&(!m||e.date.slice(5,7)===m)&&(!$("year").value||!e.date||kv(e.date)===$("year").value)&&(!$("when").value||($("when").value==="done"?e.date&&e.date<today:!e.date||e.date>=today))&&(!t||e.type===t)&&(!s||e.status===s));
+ $("eventCount").textContent=events.length;$("templeCount").textContent=temples.length;$("resultCount").textContent=rows.length+" results";
+ $("cards").innerHTML=rows.length?rows.map((e,i)=>`<article class="card">${pic("f:"+e.name,"🪔")}<div class="chips"><span class="chip">${e.type}</span><span class="chip ${statusClass(e.status)}">${e.status}</span></div><h3>${e.name}</h3><div class="meta"><b>${fmt(e.date)}</b> · ${!e.date?"":e.date<today?"✓ Completed":Math.round((new Date(e.date)-new Date(today))/864e5)+" days to go"}<br>${e.village}</div><p><b>${e.temple}</b> · ${e.deity}</p><p>${e.highlight}</p><div class="why">${why(e)}</div><button onclick="showDetail(${events.indexOf(e)})">View details</button></article>`).join(""):'<div class="empty">No matching festivals. Try clearing one or more filters.</div>';
+ $("temples").innerHTML=temples.map(x=>`<article class="card">${pic("t:"+x[0],"🛕")}<h3>${x[0]}</h3><div class="meta">${x[1]} · ${x[2]}</div><p><b>Festival watch:</b> ${x[3]}</p><button data-temple="${temples.indexOf(x)}">View photos</button><a href="${maps(x[0]+" "+x[1])}" target="_blank" rel="noopener">Open in Maps</a></article>`).join("");
+}
+function showDetail(i){let e=events[i];openView=()=>showDetail(i);$("detail").innerHTML=`<div class="chips"><span class="chip">${e.type}</span><span class="chip ${statusClass(e.status)}">${e.status}</span></div><h2>${e.name}</h2>${gallery("f:"+e.name,"Festival photos")}${gallery("t:"+tkey(e),"Temple photos")}<div class="why">${why(e)}</div><p><b>Date:</b> ${fmt(e.date)}</p><p><b>Temple:</b> ${e.temple}</p><p><b>Location:</b> ${e.village}</p><p><b>Deity:</b> ${e.deity}</p><p><b>Highlights:</b> ${e.highlight}</p><p><b>Source:</b> ${e.source}</p><p><b>Note:</b> ${e.note}</p><p><a href="${maps(e.temple+" "+e.village)}" target="_blank" rel="noopener">Open in Maps</a></p>`;$("modal").classList.add("open")}
+const WHY={
+"Pooram":["Deities are taken out in procession with percussion to honour the presiding deity.","ആരാധനാമൂർത്തിയെ ആദരിച്ച് വാദ്യമേളങ്ങളോടെ എഴുന്നള്ളിക്കുന്ന ഉത്സവം."],
+"Vela":["Offered to the deity for the protection and prosperity of the village.","നാടിന്റെ ഐശ്വര്യത്തിനും രക്ഷയ്ക്കുമായി സമർപ്പിക്കുന്ന ഉത്സവം."],
+"Thira / Theyyam":["Ritual art performed to seek the deity's blessing.","ദേവതയുടെ അനുഗ്രഹത്തിനായി നടത്തുന്ന അനുഷ്ഠാന കല."],
+"Ulsavam":["The annual temple festival, traditionally concluding with the deity's holy bath (Aarattu).","ക്ഷേത്രത്തിലെ വാർഷികോത്സവം; സാധാരണയായി ആറാട്ടോടെ സമാപിക്കുന്നു."],
+"Mamangam":["A Bhagavathy festival known for processions of decorated wooden horses.","അലങ്കരിച്ച കുതിരക്കോലങ്ങൾക്ക് പ്രസിദ്ധമായ ഭഗവതി ഉത്സവം."],
+"Pooyam":["Sacred to Lord Subramanya; devotees offer Kavadi.","സുബ്രഹ്മണ്യസ്വാമിക്ക് പ്രധാനമായ ദിനം; ഭക്തർ കാവടി സമർപ്പിക്കുന്നു."],
+"Shashti":["Recalls Lord Subramanya's victory over Surapadman; devotees fast.","സുബ്രഹ്മണ്യൻ ശൂരപദ്മനെ ജയിച്ചതിന്റെ സ്മരണ; ഭക്തർ വ്രതമെടുക്കുന്നു."],
+"Prathishta Dinam":["Anniversary of the installation of the deity.","ദേവനെ പ്രതിഷ്ഠിച്ചതിന്റെ വാർഷികം."],
+"Ayilya Pooja":["Worship of serpent deities for family well-being.","കുടുംബക്ഷേമത്തിനായി നാഗദേവതകളെ ആരാധിക്കുന്നു."],
+"Deshavilakku":["A village lamp offering to Lord Ayyappa in the Mandala season.","മണ്ഡലകാലത്ത് ദേശക്കാർ അയ്യപ്പന് സമർപ്പിക്കുന്ന വിളക്ക്."],
+"Ayyappa Vilakku":["A lamp festival in devotion to Lord Ayyappa.","അയ്യപ്പഭക്തിയോടെ നടത്തുന്ന വിളക്കുത്സവം."],
+"Uthram Vilakku":["A lamp festival held on the Uthram star.","ഉത്രം നക്ഷത്രത്തിൽ നടത്തുന്ന വിളക്കുത്സവം."],
+"Ekadasi":["A holy day when devotees fast and worship Lord Krishna.","ഭക്തർ വ്രതമെടുത്ത് ശ്രീകൃഷ്ണനെ ആരാധിക്കുന്ന പുണ്യദിനം."]};
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const why=e=>{const w=WHY[e.type]||WHY.Ulsavam;return `${w[0]}<br><span lang="ml">${w[1]}</span>`};
+const tkey=e=>(temples.find(x=>e.temple.startsWith(x[0]))||[e.temple])[0];
+// ADD PHOTOS HERE: "f:festival name" or "t:temple name" : "photos/file.jpg"
+const PHOTOS={
+// "f:Thrissur Pooram":"photos/thrissur-pooram.jpg",
+};
+const img=k=>`<img alt="${esc(k.slice(2))}" src="${esc(PHOTOS[k])}">`;
+function pic(k,icon){return `<div class="ph">${PHOTOS[k]?img(k):icon}</div>`}
+function gallery(k,title){return PHOTOS[k]?`<h3>${title}</h3>${img(k)}`:""}
+let openView=null;
+function templeView(i){const x=temples[i];$("detail").innerHTML=`<h2>${esc(x[0])}</h2>`+(gallery("t:"+x[0],"Temple photos")||"<p>No photo yet.</p>");$("modal").classList.add("open")}
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-temple]");if(b)templeView(+b.dataset.temple)});
+
+$("close").onclick=()=>$("modal").classList.remove("open");$("modal").onclick=e=>{if(e.target===$("modal"))$("modal").classList.remove("open")};
+["search","when","year","month","type","status"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
+$("export").onclick=async()=>{let cols=["date","name","temple","village","type","deity","status","highlight","source","note"];let csv=[cols.join(","),...events.map(e=>cols.map(k=>'"'+String(e[k]||"").replaceAll('"','""')+'"').join(","))].join("\n");let a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv"}));a.download="thrissur-temple-festivals.csv";a.click()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("modal").classList.remove("open")});
+render();
+</script>
+</body></html>
